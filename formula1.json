@@ -74,10 +74,10 @@
   }
  ],
  "weekend": {
-  "eventId": "73e2b761-88bc-45be-ad35-c399edfbff6c",
-  "round": 22,
-  "title": "2026 Qatar Grand Prix",
-  "body": "# ROUND 22 - QATAR\n\n**Qatar Grand Prix**\n\n# 🏁 RACE INFORMATION\n\n* **Track**: Lusail International Circuit, Doha, Qatar\n* **Race laps**: 57\n\n# ⏪ LAST TIME AT LUSAIL INTERNATIONAL CIRCUIT (2025)\n\n* **Pole position**: 1:19.387, Oscar Piastri (McLaren)\n* **Race winner**: Max Verstappen (Red Bull Racing)\n\n# 🕒 SESSION TIMES\n\n| Day | Session | UTC | ET | CET |\n|:-|:-|:-|:-|:-|\n| FRI | FP1 | 13:30 | 08:30 | 14:30 |\n| FRI | FP2 | 17:00 | 12:00 | 18:00 |\n| SAT | FP3 | 14:30 | 09:30 | 15:30 |\n| SAT | Qualifying | 18:00 | 13:00 | 19:00 |\n| SUN | Race | 16:00 | 11:00 | 17:00 |",
-  "firstSessionStart": "2026-11-27T13:30:00.000Z"
+  "eventId": "5df7b804-f7bd-48d5-9bbe-07db372ed72f",
+  "round": 23,
+  "title": "2026 Abu Dhabi Grand Prix",
+  "body": "# ROUND 23 - UNITED ARAB EMIRATES\n\n**Abu Dhabi Grand Prix**\n\n# 🏁 RACE INFORMATION\n\n* **Track**: Yas Marina Circuit, Yas Island, United Arab Emirates\n* **Race laps**: 58\n\n# ⏪ LAST TIME AT YAS MARINA CIRCUIT (2025)\n\n* **Pole position**: 1:22.207, Max Verstappen (Red Bull Racing)\n* **Race winner**: Max Verstappen (Red Bull Racing)\n\n# 🕒 SESSION TIMES\n\n| Day | Session | UTC | ET | CET |\n|:-|:-|:-|:-|:-|\n| FRI | FP1 | 09:30 | 04:30 | 10:30 |\n| FRI | FP2 | 13:00 | 08:00 | 14:00 |\n| SAT | FP3 | 10:30 | 05:30 | 11:30 |\n| SAT | Qualifying | 14:00 | 09:00 | 15:00 |\n| SUN | Race | 13:00 | 08:00 | 14:00 |",
+  "firstSessionStart": "2026-12-04T09:30:00.000Z"
  }
 }
