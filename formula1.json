@@ -1,6 +1,15 @@
 {
  "sessions": [
   {
+   "sessionId": "3c56d900-ec40-450e-b8ac-bb11b7bf7a71",
+   "eventId": "5df7b804-f7bd-48d5-9bbe-07db372ed72f",
+   "sessionType": "qualifying",
+   "startTime": "2026-12-05T14:00:00.000Z",
+   "title": "2026 Abu Dhabi GP - Qualifying Post-Session Thread",
+   "body": "# 🏁 QUALIFYING RESULTS\n\n*Provisional classification from live timing. This thread updates with the official results once F1 publishes them.*\n\n| Pos | Driver | Team | Q1 | Q2 | Q3 |\n|:-|:-|:-|:-|:-|:-|\n| 1 | Isack Hadjar | Red Bull Racing | 1:24.544 | 1:24.110 | 1:23.956 |\n| 2 | Kimi Antonelli | Mercedes | 1:25.142 | 1:24.692 | 1:24.073 |\n| 3 | George Russell | Mercedes | 1:24.965 | 1:24.495 | 1:24.160 |\n| 4 | Max Verstappen | Red Bull Racing | 1:24.635 | 1:24.171 | 1:24.164 |\n| 5 | Oscar Piastri | McLaren | 1:25.028 | 1:24.360 | 1:24.222 |\n| 6 | Lewis Hamilton | Ferrari | 1:25.000 | 1:24.578 | 1:24.225 |\n| 7 | Lando Norris | McLaren | 1:25.303 | 1:24.534 | 1:24.309 |\n| 8 | Charles Leclerc | Ferrari | 1:24.980 | 1:24.648 | 1:24.390 |\n| 9 | Arvid Lindblad | Racing Bulls | 1:25.171 | 1:24.713 | 1:24.966 |\n| 10 | Liam Lawson | Racing Bulls | 1:25.375 | 1:25.053 | 1:25.219 |\n| 11 | Pierre Gasly | Alpine | 1:25.503 | 1:25.169 | - |\n| 12 | Nico Hulkenberg | Audi | 1:25.414 | 1:25.210 | - |\n| 13 | Franco Colapinto | Alpine | 1:25.738 | 1:25.320 | - |\n| 14 | Oliver Bearman | Haas F1 Team | 1:25.602 | 1:25.548 | - |\n| 15 | Carlos Sainz | Williams | 1:26.051 | 1:25.801 | - |\n| 16 | Gabriel Bortoleto | Audi | 1:25.476 | - | - |\n| 17 | Alexander Albon | Williams | 1:26.102 | - | - |\n| 18 | Rafael Camara | Haas F1 Team | 1:26.458 | - | - |\n| 19 | Fernando Alonso | Aston Martin | 1:26.513 | - | - |\n| 20 | Lance Stroll | Aston Martin | 1:26.810 | - | - |\n| 21 | Valtteri Bottas | Cadillac | 1:26.851 | - | - |\n| 22 | Sergio Perez | Cadillac | 1:26.994 | - | - |\n\n# ℹ️ SESSION INFO\n\n* **Start**: SAT 5 DEC, 14:00 UTC\n* **Track**: Yas Marina Circuit, Yas Island\n* **Weather**: Partly cloudy, 25.9°C air, wind 17.5 kph, 60% humidity\n\n[Full timing, results and history](https://ocblacktop.com/events/5df7b804-f7bd-48d5-9bbe-07db372ed72f?sessionId=3c56d900-ec40-450e-b8ac-bb11b7bf7a71)",
+   "provisional": true
+  },
+  {
    "sessionId": "442b969d-e32c-4e76-8e0a-5c86b1ad86ff",
    "eventId": "5df7b804-f7bd-48d5-9bbe-07db372ed72f",
    "sessionType": "practice",
@@ -61,15 +70,6 @@
    "startTime": "2026-11-27T17:00:00.000Z",
    "title": "2026 Qatar GP - FP2 Post-Session Thread",
    "body": "# 🏁 FP2 RESULTS\n\n| Pos | Driver | Team | Time | Laps |\n|:-|:-|:-|:-|:-|\n| 1 | Kimi Antonelli | Mercedes | 1:23.077 | 31 |\n| 2 | George Russell | Mercedes | 1:23.204 | 33 |\n| 3 | Lando Norris | McLaren | 1:23.522 | 31 |\n| 4 | Oscar Piastri | McLaren | 1:23.549 | 32 |\n| 5 | Max Verstappen | Red Bull Racing | 1:23.576 | 31 |\n| 6 | Isack Hadjar | Red Bull Racing | 1:23.583 | 33 |\n| 7 | Charles Leclerc | Ferrari | 1:24.099 | 22 |\n| 8 | Lewis Hamilton | Ferrari | 1:24.216 | 24 |\n| 9 | Liam Lawson | Racing Bulls | 1:24.425 | 32 |\n| 10 | Arvid Lindblad | Racing Bulls | 1:24.547 | 33 |\n| 11 | Gabriel Bortoleto | Audi | 1:24.614 | 34 |\n| 12 | Pierre Gasly | Alpine | 1:24.764 | 14 |\n| 13 | Nico Hulkenberg | Audi | 1:24.871 | 25 |\n| 14 | Alexander Albon | Williams | 1:25.276 | 32 |\n| 15 | Franco Colapinto | Alpine | 1:25.733 | 31 |\n| 16 | Carlos Sainz | Williams | 1:25.839 | 30 |\n| 17 | Rafael Camara | Haas F1 Team | 1:25.962 | 32 |\n| 18 | Oliver Bearman | Haas F1 Team | 1:25.996 | 34 |\n| 19 | Fernando Alonso | Aston Martin | 1:26.046 | 27 |\n| 20 | Lance Stroll | Aston Martin | 1:26.648 | 15 |\n| 21 | Valtteri Bottas | Cadillac | 1:27.394 | 29 |\n| 22 | Sergio Perez | Cadillac | 1:27.511 | 27 |\n\n# ℹ️ SESSION INFO\n\n* **Start**: FRI 27 NOV, 17:00 UTC\n* **Track**: Lusail International Circuit, Doha\n* **Weather**: Partly cloudy, 24.6°C air, 28.1°C track, wind 2.3 kph, 73.2% humidity\n\n[Full timing, results and history](https://ocblacktop.com/events/73e2b761-88bc-45be-ad35-c399edfbff6c?sessionId=68579e16-41f5-466b-8063-e21588748506)",
-   "provisional": false
-  },
-  {
-   "sessionId": "e80bfb45-3684-4fa4-9ca6-a60dc5888b03",
-   "eventId": "73e2b761-88bc-45be-ad35-c399edfbff6c",
-   "sessionType": "practice",
-   "startTime": "2026-11-27T13:30:00.000Z",
-   "title": "2026 Qatar GP - FP1 Post-Session Thread",
-   "body": "# 🏁 FP1 RESULTS\n\n| Pos | Driver | Team | Time | Laps |\n|:-|:-|:-|:-|:-|\n| 1 | Kimi Antonelli | Mercedes | 1:23.217 | 31 |\n| 2 | George Russell | Mercedes | 1:23.724 | 29 |\n| 3 | Isack Hadjar | Red Bull Racing | 1:23.878 | 25 |\n| 4 | Lando Norris | McLaren | 1:24.067 | 26 |\n| 5 | Oscar Piastri | McLaren | 1:24.077 | 30 |\n| 6 | Max Verstappen | Red Bull Racing | 1:24.133 | 26 |\n| 7 | Charles Leclerc | Ferrari | 1:24.473 | 30 |\n| 8 | Lewis Hamilton | Ferrari | 1:24.575 | 27 |\n| 9 | Arvid Lindblad | Racing Bulls | 1:24.601 | 27 |\n| 10 | Pierre Gasly | Alpine | 1:24.874 | 28 |\n| 11 | Gabriel Bortoleto | Audi | 1:25.053 | 25 |\n| 12 | Franco Colapinto | Alpine | 1:25.409 | 28 |\n| 13 | Nico Hulkenberg | Audi | 1:25.437 | 29 |\n| 14 | Liam Lawson | Racing Bulls | 1:25.593 | 27 |\n| 15 | Rafael Camara | Haas F1 Team | 1:25.685 | 26 |\n| 16 | Alexander Albon | Williams | 1:25.692 | 26 |\n| 17 | Oliver Bearman | Haas F1 Team | 1:25.766 | 26 |\n| 18 | Carlos Sainz | Williams | 1:25.992 | 27 |\n| 19 | Jak Crawford | Aston Martin | 1:26.306 | 25 |\n| 20 | Lance Stroll | Aston Martin | 1:26.416 | 21 |\n| 21 | Sergio Perez | Cadillac | 1:26.686 | 25 |\n| 22 | Valtteri Bottas | Cadillac | 1:26.909 | 27 |\n\n# ℹ️ SESSION INFO\n\n* **Start**: FRI 27 NOV, 13:30 UTC\n* **Track**: Lusail International Circuit, Doha\n* **Weather**: Mostly clear, 26.5°C air, 31.8°C track, wind 9.3 kph, 55.4% humidity\n\n[Full timing, results and history](https://ocblacktop.com/events/73e2b761-88bc-45be-ad35-c399edfbff6c?sessionId=e80bfb45-3684-4fa4-9ca6-a60dc5888b03)",
    "provisional": false
   }
  ],
