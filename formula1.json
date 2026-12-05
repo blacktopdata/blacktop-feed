@@ -1,6 +1,15 @@
 {
  "sessions": [
   {
+   "sessionId": "442b969d-e32c-4e76-8e0a-5c86b1ad86ff",
+   "eventId": "5df7b804-f7bd-48d5-9bbe-07db372ed72f",
+   "sessionType": "practice",
+   "startTime": "2026-12-05T10:30:00.000Z",
+   "title": "2026 Abu Dhabi GP - FP3 Post-Session Thread",
+   "body": "# 🏁 FP3 RESULTS\n\n*Provisional classification from live timing. This thread updates with the official results once F1 publishes them.*\n\n| Pos | Driver | Team | Time | Laps |\n|:-|:-|:-|:-|:-|\n| 1 | Lando Norris | McLaren | 1:24.902 | 17 |\n| 2 | George Russell | Mercedes | 1:25.062 | 16 |\n| 3 | Oscar Piastri | McLaren | 1:25.104 | 16 |\n| 4 | Max Verstappen | Red Bull Racing | 1:25.155 | 14 |\n| 5 | Kimi Antonelli | Mercedes | 1:25.296 | 17 |\n| 6 | Isack Hadjar | Red Bull Racing | 1:25.344 | 14 |\n| 7 | Lewis Hamilton | Ferrari | 1:25.365 | 19 |\n| 8 | Charles Leclerc | Ferrari | 1:25.472 | 22 |\n| 9 | Arvid Lindblad | Racing Bulls | 1:25.631 | 14 |\n| 10 | Gabriel Bortoleto | Audi | 1:25.746 | 18 |\n| 11 | Liam Lawson | Racing Bulls | 1:25.967 | 22 |\n| 12 | Nico Hulkenberg | Audi | 1:25.972 | 20 |\n| 13 | Franco Colapinto | Alpine | 1:26.394 | 20 |\n| 14 | Oliver Bearman | Haas F1 Team | 1:26.462 | 18 |\n| 15 | Alexander Albon | Williams | 1:26.719 | 22 |\n| 16 | Carlos Sainz | Williams | 1:26.861 | 19 |\n| 17 | Rafael Camara | Haas F1 Team | 1:26.907 | 18 |\n| 18 | Pierre Gasly | Alpine | 1:26.910 | 20 |\n| 19 | Fernando Alonso | Aston Martin | 1:27.084 | 16 |\n| 20 | Lance Stroll | Aston Martin | 1:27.359 | 20 |\n| 21 | Valtteri Bottas | Cadillac | 1:27.461 | 16 |\n| 22 | Sergio Perez | Cadillac | 1:27.524 | 18 |\n\n# ℹ️ SESSION INFO\n\n* **Start**: SAT 5 DEC, 10:30 UTC\n* **Track**: Yas Marina Circuit, Yas Island\n* **Weather**: Clear, 26°C air, wind 17.9 kph, 62% humidity\n\n[Full timing, results and history](https://ocblacktop.com/events/5df7b804-f7bd-48d5-9bbe-07db372ed72f?sessionId=442b969d-e32c-4e76-8e0a-5c86b1ad86ff)",
+   "provisional": true
+  },
+  {
    "sessionId": "3f88f172-20df-4d23-9dee-8d18718747e6",
    "eventId": "5df7b804-f7bd-48d5-9bbe-07db372ed72f",
    "sessionType": "practice",
@@ -61,15 +70,6 @@
    "startTime": "2026-11-27T13:30:00.000Z",
    "title": "2026 Qatar GP - FP1 Post-Session Thread",
    "body": "# 🏁 FP1 RESULTS\n\n| Pos | Driver | Team | Time | Laps |\n|:-|:-|:-|:-|:-|\n| 1 | Kimi Antonelli | Mercedes | 1:23.217 | 31 |\n| 2 | George Russell | Mercedes | 1:23.724 | 29 |\n| 3 | Isack Hadjar | Red Bull Racing | 1:23.878 | 25 |\n| 4 | Lando Norris | McLaren | 1:24.067 | 26 |\n| 5 | Oscar Piastri | McLaren | 1:24.077 | 30 |\n| 6 | Max Verstappen | Red Bull Racing | 1:24.133 | 26 |\n| 7 | Charles Leclerc | Ferrari | 1:24.473 | 30 |\n| 8 | Lewis Hamilton | Ferrari | 1:24.575 | 27 |\n| 9 | Arvid Lindblad | Racing Bulls | 1:24.601 | 27 |\n| 10 | Pierre Gasly | Alpine | 1:24.874 | 28 |\n| 11 | Gabriel Bortoleto | Audi | 1:25.053 | 25 |\n| 12 | Franco Colapinto | Alpine | 1:25.409 | 28 |\n| 13 | Nico Hulkenberg | Audi | 1:25.437 | 29 |\n| 14 | Liam Lawson | Racing Bulls | 1:25.593 | 27 |\n| 15 | Rafael Camara | Haas F1 Team | 1:25.685 | 26 |\n| 16 | Alexander Albon | Williams | 1:25.692 | 26 |\n| 17 | Oliver Bearman | Haas F1 Team | 1:25.766 | 26 |\n| 18 | Carlos Sainz | Williams | 1:25.992 | 27 |\n| 19 | Jak Crawford | Aston Martin | 1:26.306 | 25 |\n| 20 | Lance Stroll | Aston Martin | 1:26.416 | 21 |\n| 21 | Sergio Perez | Cadillac | 1:26.686 | 25 |\n| 22 | Valtteri Bottas | Cadillac | 1:26.909 | 27 |\n\n# ℹ️ SESSION INFO\n\n* **Start**: FRI 27 NOV, 13:30 UTC\n* **Track**: Lusail International Circuit, Doha\n* **Weather**: Mostly clear, 26.5°C air, 31.8°C track, wind 9.3 kph, 55.4% humidity\n\n[Full timing, results and history](https://ocblacktop.com/events/73e2b761-88bc-45be-ad35-c399edfbff6c?sessionId=e80bfb45-3684-4fa4-9ca6-a60dc5888b03)",
-   "provisional": false
-  },
-  {
-   "sessionId": "d531cb39-745b-452a-ab8b-e205c60c5976",
-   "eventId": "9d61f4a9-94fb-455b-aba0-b9a6725292e4",
-   "sessionType": "race",
-   "startTime": "2026-11-22T04:00:00.000Z",
-   "title": "2026 Las Vegas GP - Race Post-Session Thread",
-   "body": "# 🏁 RACE RESULTS\n\n| Pos | Driver | Team | Laps | Time/Status | Points |\n|:-|:-|:-|:-|:-|:-|\n| 1 | Max Verstappen | Red Bull Racing | 50 | 1:27:39.624 | 25 |\n| 2 | Lando Norris | McLaren | 50 | +0.639s | 18 |\n| 3 | Oscar Piastri | McLaren | 50 | +1.529s | 15 |\n| 4 | Kimi Antonelli | Mercedes | 50 | +2.574s | 12 |\n| 5 | Pierre Gasly | Alpine | 50 | +2.927s | 10 |\n| 6 | Franco Colapinto | Alpine | 50 | +7.955s | 8 |\n| 7 | Lewis Hamilton | Ferrari | 50 | +12.795s | 6 |\n| 8 | Carlos Sainz | Williams | 50 | +12.938s | 4 |\n| 9 | George Russell | Mercedes | 50 | +13.192s | 2 |\n| 10 | Charles Leclerc | Ferrari | 50 | +17.554s | 1 |\n| 11 | Nico Hulkenberg | Audi | 50 | +22.720s | 0 |\n| 12 | Gabriel Bortoleto | Audi | 50 | +28.602s | 0 |\n| 13 | Oliver Bearman | Haas F1 Team | 50 | +28.843s | 0 |\n| 14 | Liam Lawson | Racing Bulls | 50 | +36.588s | 0 |\n| 15 | Isack Hadjar | Red Bull Racing | 50 | +46.488s | 0 |\n| 16 | Rafael Camara | Haas F1 Team | 50 | +47.814s | 0 |\n| 17 | Lance Stroll | Aston Martin | 50 | +68.353s | 0 |\n| 18 | Valtteri Bottas | Cadillac | 50 | +71.673s | 0 |\n| 19 | Fernando Alonso | Aston Martin | 49 | DNF | 0 |\n| NC | Arvid Lindblad | Racing Bulls | 19 | DNF | 0 |\n| NC | Sergio Perez | Cadillac | 17 | DNF | 0 |\n| NC | Alexander Albon | Williams | 0 | DNS | 0 |\n\n# ℹ️ SESSION INFO\n\n* **Start**: SUN 22 NOV, 04:00 UTC\n* **Track**: Las Vegas Strip Circuit, Las Vegas\n* **Weather**: Overcast, 11.8°C air, 14.3°C track, wind 8.3 kph, 31.2% humidity\n\n[Full timing, results and history](https://ocblacktop.com/events/9d61f4a9-94fb-455b-aba0-b9a6725292e4?sessionId=d531cb39-745b-452a-ab8b-e205c60c5976)",
    "provisional": false
   }
  ],
