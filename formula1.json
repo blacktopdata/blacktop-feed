@@ -77,7 +77,7 @@
   "eventId": "ee717982-5623-40df-b50f-f67797632cdf",
   "round": 1,
   "title": "2027 Bahrain Grand Prix",
-  "body": "# ROUND 1 - BAHRAIN\n\n**Bahrain Grand Prix**\n\n# 🏁 RACE INFORMATION\n\n* **Track**: Bahrain International Circuit, Sakhir, Bahrain",
-  "firstSessionStart": null
+  "body": "# ROUND 1 - BAHRAIN\n\n**Bahrain Grand Prix**\n\n# 🏁 RACE INFORMATION\n\n* **Track**: Bahrain International Circuit, Sakhir, Bahrain\n\n# 🕒 SESSION TIMES\n\n| Day | Session | UTC | ET | CET |\n|:-|:-|:-|:-|:-|\n| FRI | FP1 | 11:30 | 06:30 | 12:30 |\n| FRI | Sprint Q | 15:30 | 10:30 | 16:30 |\n| SAT | Sprint | 12:00 | 07:00 | 13:00 |\n| SAT | Qualifying | 16:00 | 11:00 | 17:00 |\n| SUN | Race | 15:00 | 11:00 | 16:00 |",
+  "firstSessionStart": "2027-03-12T11:30:00.000Z"
  }
 }
